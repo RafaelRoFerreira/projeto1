@@ -1,0 +1,10 @@
+print ("esse chat é para somar numeros")
+while True:
+    try:
+        n1 = int(input("digite seu primeiro numero:"))
+        n2 = int(input("digite seu segundo numero:"))
+        print ("sua soma é", str(n1 + n2))
+    except ValueError:
+        print ("digite apenas numeros")
+    else:
+        break
